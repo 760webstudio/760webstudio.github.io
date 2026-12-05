@@ -14,9 +14,9 @@
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-:root{--sand:#f6efe3;--sand2:#ede2cf;--ink:#0e2a33;--muted:#4f6670;--teal:#0f8b8d;--teal-d:#0a6567;--aqua:#7fd6d2;--sun:#f2a541;--line:#e2d6c1;--head:'Bricolage Grotesque',system-ui,sans-serif;--sans:'Figtree',system-ui,sans-serif}
+:root{--sand:#fbf6f0;--sand2:#f6ead8;--ink:#0e3a5c;--muted:#4d6478;--teal:#0a7fb5;--teal-d:#086793;--aqua:#f0cb97;--sun:#f19339;--clay:#b85a1a;--line:#eedfca;--head:'Montserrat',system-ui,sans-serif;--sans:'Figtree',system-ui,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{background:var(--sand);color:var(--ink);font:400 1.0625rem/1.6 var(--sans);-webkit-font-smoothing:antialiased;padding-bottom:64px}
@@ -24,9 +24,9 @@ body{background:var(--sand);color:var(--ink);font:400 1.0625rem/1.6 var(--sans);
 a{color:inherit}img{display:block;max-width:100%}
 .wrap{width:min(100% - 2.5rem,1100px);margin-inline:auto}
 h1,h2,h3{font-family:var(--head);line-height:1.02;letter-spacing:-.02em}
-h2{font-size:clamp(2rem,1.4rem + 2.4vw,3rem);font-weight:800}
+h2{font-size:clamp(1.8rem,1.3rem + 2.2vw,2.7rem);font-weight:900;text-transform:uppercase}
 h3{font-size:1.25rem;font-weight:800}
-.eyebrow{font-weight:800;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--teal)}
+.eyebrow{font-weight:800;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--clay)}
 .demo-bar{background:var(--ink);color:#cfe3e4;font-size:.8rem;text-align:center;padding:.5rem 1rem}
 .demo-bar a{color:#fff;font-weight:800}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;background:var(--teal);color:#fff;border:0;border-radius:14px;padding:.9rem 1.4rem;font:800 1rem var(--sans);text-decoration:none;cursor:pointer;transition:background .18s,transform .18s}
@@ -37,16 +37,16 @@ h3{font-size:1.25rem;font-weight:800}
 .header__in{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.7rem}
 .brand{display:flex;align-items:center;gap:.6rem;text-decoration:none;font:800 1.15rem/1.05 var(--head)}
 .brand small{display:block;font:600 .7rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-.drop{width:34px;height:34px}
+.drop{width:52px;height:auto;border-radius:6px}
 .nav{display:none;gap:1.6rem;font-weight:600}
 .nav a{text-decoration:none;color:var(--muted)}
 .nav a:hover{color:var(--teal)}
 @media(min-width:880px){.nav{display:flex}}
 .hide-sm{display:none}@media(min-width:800px){.hide-sm{display:inline-flex}}
-.hero{padding-block:3rem 4rem}
+.hero{padding-block:3rem 4rem;background:linear-gradient(180deg,var(--sand) 0%,var(--sand) 70%,var(--sand2) 100%)}
 .hero__grid{display:grid;gap:2.4rem;align-items:center}
 @media(min-width:900px){.hero__grid{grid-template-columns:1.1fr .9fr}}
-.hero h1{font-size:clamp(2.8rem,1.4rem + 5.4vw,5.4rem);font-weight:800;margin:.7rem 0 1.1rem}
+.hero h1{font-size:clamp(2.5rem,1.2rem + 4.8vw,4.8rem);font-weight:900;text-transform:uppercase;margin:.7rem 0 1.1rem}
 .hero h1 span{color:var(--teal)}
 .lede{font-size:1.15rem;color:var(--muted);max-width:44ch}
 .cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.8rem}
@@ -55,15 +55,15 @@ h3{font-size:1.25rem;font-weight:800}
 .hero__pic{position:relative;justify-self:center;width:min(400px,100%)}
 .hero__pic img{width:100%;aspect-ratio:5/8;object-fit:cover;border-radius:28px}
 .hero__pic .tag{position:absolute;left:-14px;bottom:28px;background:var(--ink);color:#fff;border-radius:16px;padding:.8rem 1rem;font-weight:800;line-height:1.25;max-width:220px}
-.hero__pic .tag b{color:var(--aqua)}
+.hero__pic .tag b{color:var(--sun)}
 .services{background:var(--ink);color:#e8f2f2;padding-block:4.5rem}
-.services .eyebrow{color:var(--aqua)}
+.services .eyebrow{color:var(--sun)}
 .sgrid{display:grid;gap:1px;background:rgba(255,255,255,.12);border-radius:20px;overflow:hidden;margin-top:2rem}
 @media(min-width:760px){.sgrid{grid-template-columns:repeat(2,1fr)}}
 .svc{background:var(--ink);padding:1.6rem 1.5rem}
 .svc h3{color:#fff;display:flex;align-items:center;gap:.6rem}
-.svc h3 i{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:9px;background:var(--teal);font-style:normal;font-size:.85rem}
-.svc p{color:#a9c4c7;margin-top:.45rem}
+.svc h3 i{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:9px;background:var(--sun);color:var(--ink);font-style:normal;font-size:.85rem}
+.svc p{color:#b9cad8;margin-top:.45rem}
 .ba{padding-block:4.5rem}
 .ba__grid{display:grid;gap:2.2rem;align-items:center}
 @media(min-width:900px){.ba__grid{grid-template-columns:1fr 1fr}}
@@ -103,7 +103,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--teal);border-col
 <body>
 <div class="demo-bar" role="note">Free website preview made for Splash of the Desert by <a href="https://760webstudio.github.io/" target="_blank" rel="noopener">760 Web Studio</a>.</div>
 <header class="header"><div class="wrap header__in">
-  <a class="brand" href="#top"><svg class="drop" viewBox="0 0 34 34" aria-hidden="true"><path d="M17 3C12 11 7 16 7 22a10 10 0 0 0 20 0c0-6-5-11-10-19z" fill="#0f8b8d"/><path d="M11 23c2 2 5 3 8 2" stroke="#7fd6d2" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span>Splash of the Desert<small>Pool services</small></span></a>
+  <a class="brand" href="#top"><img class="drop" src="img/emblem.jpg" alt="" width="52" height="37"><span style="text-transform:uppercase;letter-spacing:.02em">Splash of the Desert<small>Pool services</small></span></a>
   <nav class="nav" aria-label="Main"><a href="#services">Services</a><a href="#work">Our work</a><a href="#quote">Free quote</a></nav>
   <a class="btn hide-sm" href="sms:+17608838368">Text for a quote</a>
 </div></header>
@@ -150,6 +150,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--teal);border-col
       <p class="lede">Fill this out and it opens a text with everything ready. Or just call or text.</p>
       <a class="phone-big" href="tel:+17608838368">(760) 883-8368</a>
       <p class="area"><b>Service area:</b> the Coachella Valley, from Indio to Palm Desert.</p>
+      <img src="img/logo.jpg" alt="Splash of the Desert Pool Services logo" width="220" height="222" style="width:220px;margin-top:1.6rem;border-radius:18px;border:1px solid var(--line)">
       <div class="cta"><a class="btn btn--ghost" href="https://www.instagram.com/splashofthedesert/" target="_blank" rel="noopener">Instagram</a></div>
     </div>
     <form id="qForm">
