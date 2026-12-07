@@ -78,6 +78,13 @@ h3{font-size:1.5rem}
 .rows li:last-child{border:0}
 .rows b{color:var(--acc);white-space:nowrap}
 .small{color:var(--muted);font-size:.88rem;margin-top:.6rem}
+.gal{padding-block:4.5rem;border-top:1px solid var(--line)}
+.ggrid{display:grid;gap:.8rem;grid-template-columns:repeat(2,1fr)}
+@media(min-width:900px){.ggrid{grid-template-columns:repeat(3,1fr)}}
+.ggrid figure{position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.ggrid img{width:100%;aspect-ratio:3/4;object-fit:cover;transition:transform .4s}
+.ggrid figure:hover img{transform:scale(1.04)}
+.ggrid figcaption{position:absolute;left:0;right:0;bottom:0;padding:2.2rem .9rem .8rem;background:linear-gradient(transparent,rgba(0,0,0,.78));color:#fff;font-weight:700;font-size:.92rem}
 .quote{padding-block:4.5rem;border-top:1px solid var(--line)}
 .quote__grid{display:grid;gap:2.4rem}
 @media(min-width:900px){.quote__grid{grid-template-columns:1fr 1fr;align-items:start}}
@@ -101,7 +108,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--acc);border-colo
 <div class="demo-bar" role="note">Free website preview made for Desert Valley Hauling by <a href="https://760webstudio.github.io/" target="_blank" rel="noopener">760 Web Studio</a>.</div>
 <header class="header"><div class="wrap header__in">
   <a class="brand" href="#top" aria-label="Desert Valley Hauling & Junk Removal home"><img src="img/logo.jpg" alt="Desert Valley Hauling & Junk Removal logo"></a>
-  <nav class="nav" aria-label="Main"><a href="#services">Services</a><a href="#quote">Free quote</a></nav>
+  <nav class="nav" aria-label="Main"><a href="#services">Services</a><a href="#work">Our work</a><a href="#quote">Quote</a></nav>
   <a class="btn hide-sm" href="sms:+17606259562">Text (760) 625-9562</a>
 </div></header>
 <main id="top">
@@ -110,19 +117,20 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--acc);border-colo
       <p class="eyebrow">Hauling · Junk removal · Coachella Valley</p>
       <h1>We do the <em>heavy lifting.</em></h1>
       <p class="lede">Junk, rock, tree trimmings, construction debris, garage clean-outs. Call or text, and we haul it away.</p>
-      <div class="cta"><a class="btn" href="#quote">Get a free quote</a><a class="btn btn--ghost" href="tel:+17606259562">Call (760) 625-9562</a></div>
-      <div class="chips"><span>Call, text or DM</span><span>Coachella Valley</span><span>Big or small jobs</span></div>
+      <div class="cta"><a class="btn" href="#quote">Get a quote</a><a class="btn btn--ghost" href="tel:+17606259562">Call (760) 625-9562</a></div>
+      <div class="chips"><span>Call, text or DM</span><span>Junk · Trees · Rock</span><span>Coachella Valley</span></div>
     </div>
     <div class="hero__pic"><img src="img/trees.jpg" alt="Overgrown trees being trimmed with debris ready to haul away" width="380" height="475"><p class="badge">Coachella Valley · <b>call or text</b></p></div>
   </div></section>
   <section class="pk" id="services"><div class="wrap">
-    <div class="sec-head"><h2>What we do</h2><p>Every job is quoted for free.</p></div>
+    <div class="sec-head"><h2>What we do</h2><p>Call or text for a quote.</p></div>
     <div class="pgrid"><article class="pkg"><h3>Junk removal</h3><p class="sub">Furniture, appliances, garage clean-outs and dump runs.</p><ul><li>Garages cleared so you can use them again</li><li>Unwanted items hauled away</li></ul></article><article class="pkg"><h3>Construction cleanup</h3><p class="sub">Remodel and job-site debris, gone.</p><ul><li>Rock removal, by the ton</li><li>Material delivery & flooring removal</li></ul></article><article class="pkg"><h3>Tree trimming</h3><p class="sub">Overgrown trees and palms cut back.</p><ul><li>Trimmed, cleaned up & hauled away</li><li>Palms and trees, big or small</li></ul></article><article class="pkg"><h3>Yard cleanups</h3><p class="sub">Get your yard back.</p><ul><li>Debris, branches & rock</li><li>Property clean-outs</li></ul></article><article class="pkg"><h3>Handyman</h3><p class="sub">Small fixes while we’re there.</p><ul><li>Ask about your project</li><li>Call or text for a quote</li></ul></article></div>
     <div class="extras"><div class="box"><h3>Real jobs</h3><ul class="rows"><li><span>Rock removed on one remodel</span><b>~10 tons</b></li><li><span>One cleanup job</span><b>13 palms + 10 trees</b></li><li><span>Rock removal</span><b>1.6 tons</b></li></ul><p class="small">From one dump run to whole-property cleanups.</p></div></div>
   </div></section>
+  <section class="gal" id="work"><div class="wrap"><div class="sec-head"><h2>Recent work</h2><p>Real jobs from around the valley.</p></div><div class="ggrid"><figure><img src="img/g1.jpg" alt="Overgrown palm, before the trim" loading="lazy"><figcaption>Overgrown palm, before the trim</figcaption></figure><figure><img src="img/g6.jpg" alt="Trimming a palm, up top" loading="lazy"><figcaption>Trimming a palm, up top</figcaption></figure><figure><img src="img/g2.jpg" alt="Palms cleaned up and looking sharp" loading="lazy"><figcaption>Palms cleaned up and looking sharp</figcaption></figure><figure><img src="img/g3.jpg" alt="Construction debris, loaded and hauled" loading="lazy"><figcaption>Construction debris, loaded and hauled</figcaption></figure><figure><img src="img/g5.jpg" alt="Junk pile, ready to go" loading="lazy"><figcaption>Junk pile, ready to go</figcaption></figure><figure><img src="img/g4.jpg" alt="Yard cleanup" loading="lazy"><figcaption>Yard cleanup</figcaption></figure></div></div></section>
   <section class="quote" id="quote"><div class="wrap quote__grid">
     <div>
-      <p class="eyebrow">Free quote</p>
+      <p class="eyebrow">Get a quote</p>
       <h2>Tell us about the job</h2>
       <p class="lede" style="margin-top:1rem">Fill this out and it opens a text with everything ready. Add a photo and hit send.</p>
       <a class="phone-big" href="tel:+17606259562">(760) 625-9562</a>
