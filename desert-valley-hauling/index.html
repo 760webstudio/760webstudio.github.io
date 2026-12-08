@@ -54,10 +54,9 @@ a{color:inherit}
 .hero .acts{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.8rem}
 .hero .btn--line{color:var(--paper)}
 .hero .btn--line:hover{background:var(--paper);color:var(--asphalt);border-color:var(--paper)}
-.hero__photo{position:relative;min-height:56vh}
-.hero__photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-@media(max-width:899px){.hero__photo{order:-1;min-height:48vh}.hero__photo::after{content:"";position:absolute;inset:auto 0 0 0;height:40%;background:linear-gradient(transparent,var(--asphalt))}}
-.hero__stamp{position:absolute;right:1.2rem;top:1.2rem;z-index:2;background:var(--marigold);color:var(--asphalt);font:800 1.05rem/1.05 var(--display);text-transform:uppercase;padding:.8rem .9rem;border-radius:10px;transform:rotate(-4deg);box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.hero__photo{position:relative;min-height:420px}
+.hero__photo img{position:absolute;top:50%;transform:translateY(-50%);aspect-ratio:555/585;left:0;right:max(2.5rem,calc((100vw - 1180px)/2));width:calc(100% - max(2.5rem,calc((100vw - 1180px)/2)));height:auto;max-height:calc(100% - 4.8rem);object-fit:cover;object-position:50% 35%;border-radius:18px;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+@media(max-width:899px){.hero__photo{order:-1;height:50vh;min-height:300px}.hero__photo img{top:1.25rem;transform:none;aspect-ratio:auto;bottom:0;max-height:none;left:1.25rem;right:1.25rem;width:calc(100% - 2.5rem);height:calc(100% - 1.25rem)}}
 
 @media (prefers-reduced-motion:no-preference){
   .hero h1 span{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
@@ -78,37 +77,31 @@ a{color:inherit}
 .rows b{font:800 clamp(2rem,1.4rem + 2.2vw,3.1rem)/1 var(--display);text-transform:uppercase}
 .rows span{color:#5b4f43}
 
-/* LOAD TICKETS */
-.tickets{background:var(--asphalt);color:var(--paper);padding-block:4.5rem}
+/* STATS */
+.tickets{background:var(--asphalt);color:var(--paper);padding-block:5rem}
 .tickets .lede{color:#cbbfb0;margin-top:.8rem;max-width:44ch}
-.tk{display:grid;gap:1.1rem;margin-top:2.4rem}
+.tk{display:grid;margin-top:3rem;border-top:2px solid #3a332d}
 @media(min-width:820px){.tk{grid-template-columns:repeat(3,1fr)}}
-.ticket{position:relative;background:var(--paper);color:var(--asphalt);border-radius:6px;padding:1.4rem 1.4rem 1.2rem;
-  -webkit-mask:radial-gradient(circle 9px at 0 62%,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 9px at 100% 62%,#0000 98%,#000) right/51% 100% no-repeat;
-          mask:radial-gradient(circle 9px at 0 62%,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 9px at 100% 62%,#0000 98%,#000) right/51% 100% no-repeat}
-.ticket small{display:block;font-size:.85rem;color:var(--dust)}
-.ticket strong{display:block;font:900 3.4rem/1 var(--display);margin:.35rem 0 .2rem;color:var(--sunset)}
-.ticket p{font-weight:500}
-.ticket hr{border:0;border-top:2px dashed #d6c8b3;margin:1.1rem 0 .7rem}
-.ticket em{font-style:normal;font-size:.85rem;color:var(--dust)}
+.ticket{padding:2rem 0 1.5rem;border-bottom:2px solid #3a332d}
+@media(min-width:820px){.ticket{padding:2.2rem 2rem 0 0;border-bottom:0}.ticket+.ticket{padding-left:2rem;border-left:2px solid #3a332d}}
+.ticket strong{display:block;font:900 clamp(4rem,3rem + 3vw,6rem)/.9 var(--display);color:var(--marigold);white-space:nowrap}
+.ticket p{color:#d9cfc1;margin-top:.8rem;max-width:26ch}
 
 /* WORK */
 .work{padding-block:5rem}
 .work__head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:1rem;margin-bottom:1.8rem}
 .work__head p{color:#5b4f43}
-.mosaic{display:grid;gap:.75rem;grid-template-columns:repeat(2,1fr)}
-@media(min-width:900px){.mosaic{grid-template-columns:repeat(3,1fr);grid-auto-rows:300px}
-  .mosaic figure:nth-child(1){grid-column:span 2;grid-row:span 2}}
-.mosaic figure{position:relative;overflow:hidden;border-radius:14px;background:#d9ccb6;aspect-ratio:3/4}
-@media(min-width:900px){.mosaic figure{aspect-ratio:auto}}
-.mosaic img{width:100%;height:100%;object-fit:cover}
-.mosaic figcaption{position:absolute;left:.6rem;bottom:.6rem;right:.6rem;background:rgba(28,25,23,.82);color:#fff;font-size:.88rem;font-weight:500;padding:.45rem .7rem;border-radius:8px;width:fit-content;max-width:calc(100% - 1.2rem)}
+.mosaic{display:grid;gap:1rem;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:900px){.mosaic{grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem}}
+.mosaic figure{overflow:hidden;border-radius:16px;background:#d9ccb6;aspect-ratio:4/5}
+.mosaic img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.mosaic figure:hover img{transform:scale(1.03)}
 
 /* STEPS */
 .steps{padding-block:0 5rem}
 .steps ol{list-style:none;display:grid;gap:1rem;counter-reset:s}
 @media(min-width:820px){.steps ol{grid-template-columns:repeat(3,1fr)}}
-.steps li{counter-increment:s;background:var(--paper);border-radius:14px;padding:1.4rem;display:grid;grid-template-columns:auto 1fr;gap:.2rem 1rem;align-items:start}
+.steps li{counter-increment:s;border-top:4px solid var(--asphalt);padding-top:1.2rem;display:grid;grid-template-columns:auto 1fr;gap:.2rem 1rem;align-items:start}
 .steps li::before{content:counter(s);grid-row:span 2;font:900 3rem/1 var(--display);color:var(--sunset)}
 .steps b{font:800 1.5rem/1.1 var(--display);text-transform:uppercase}
 .steps span{color:#5b4f43}
@@ -136,6 +129,10 @@ footer a{color:var(--marigold)}
 .mbar a{color:#fff;text-align:center;padding:1.05rem .5rem;font:700 1rem var(--body);text-decoration:none}
 .mbar a:last-child{background:var(--sunset)}
 @media(min-width:820px){.mbar{display:none}}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .7s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+.btn:active{transform:scale(.97)}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
 </style>
 </head>
 <body>
@@ -155,8 +152,8 @@ footer a{color:var(--marigold)}
       </div>
     </div>
     <div class="hero__photo">
-      <img src="img/g2.jpg" alt="A row of tall palm trees, freshly trimmed, against a clear desert sky" width="555" height="738">
-      <p class="hero__stamp">Coachella<br>Valley</p>
+      <img src="img/g2c.jpg" alt="A row of tall palm trees, freshly trimmed, against a clear desert sky" width="555" height="738">
+      
     </div>
   </div>
 </header>
@@ -183,9 +180,9 @@ footer a{color:var(--marigold)}
       <h2 id="tk-h">Recent loads</h2>
       <p class="lede">Numbers from real jobs we've posted on Instagram.</p>
       <div class="tk">
-        <article class="ticket"><small>Remodel, exterior</small><strong>~10 tons</strong><p>Rock removed from the outside of one remodel.</p><hr><em>Construction cleanup</em></article>
-        <article class="ticket"><small>One cleanup job</small><strong>13 + 10</strong><p>Thirteen palm trees and ten trees, cleared in one go.</p><hr><em>Tree &amp; palm trimming</em></article>
-        <article class="ticket"><small>Another rock job</small><strong>1.6 tons</strong><p>More rock out, loaded and hauled off.</p><hr><em>Rock removal</em></article>
+        <div class="ticket"><strong>~10 tons</strong><p>Rock removed from the outside of one remodel.</p></div>
+        <div class="ticket"><strong>23 trees</strong><p>Thirteen palms and ten trees cleared on one job.</p></div>
+        <div class="ticket"><strong>1.6 tons</strong><p>More rock out, loaded and hauled off.</p></div>
       </div>
     </div>
   </section>
@@ -194,12 +191,12 @@ footer a{color:var(--marigold)}
     <div class="wrap">
       <div class="work__head"><h2 id="work-h">The work</h2><p>Photos from jobs around the valley.</p></div>
       <div class="mosaic">
-        <figure><img src="img/g1.jpg" alt="Overgrown palm tree with dead fronds hanging down" loading="lazy"><figcaption>Overgrown palm, before the trim</figcaption></figure>
-        <figure><img src="img/g6.jpg" alt="Crew member trimming a palm from the top" loading="lazy"><figcaption>Trimming from the top</figcaption></figure>
-        <figure><img src="img/g3.jpg" alt="Trailer loaded with drywall and construction debris" loading="lazy"><figcaption>Remodel debris, loaded</figcaption></figure>
-        <figure><img src="img/trees.jpg" alt="Overgrown trees along a block wall being cut back" loading="lazy"><figcaption>Trees cut back along a wall</figcaption></figure>
-        <figure><img src="img/g5.jpg" alt="Pile of junk and bags ready for removal" loading="lazy"><figcaption>Junk pile, ready to go</figcaption></figure>
-        <figure><img src="img/g4.jpg" alt="Backyard with overgrown shrubs during a yard cleanup job" loading="lazy"><figcaption>Yard cleanup</figcaption></figure>
+        <figure><img src="img/g1c.jpg" alt="Overgrown palm tree with dead fronds hanging down" loading="lazy"></figure>
+        <figure><img src="img/g6.jpg" alt="Crew member trimming a palm from the top" loading="lazy"></figure>
+        <figure><img src="img/g3c.jpg" alt="Trailer loaded with drywall and construction debris" loading="lazy"></figure>
+        <figure><img src="img/trees.jpg" alt="Overgrown trees along a block wall being cut back" loading="lazy"></figure>
+        <figure><img src="img/g5c.jpg" alt="Pile of junk and bags ready for removal" loading="lazy"></figure>
+        <figure><img src="img/g4.jpg" alt="Backyard with overgrown shrubs during a yard cleanup job" loading="lazy"></figure>
       </div>
     </div>
   </section>
@@ -240,6 +237,10 @@ footer a{color:var(--marigold)}
 document.getElementById('q').addEventListener('submit',function(e){e.preventDefault();var f=e.target;
 var b="Hi Desert Valley Hauling, I need help with: "+f.need.value+". Name: "+f.name.value+". City: "+f.city.value+". "+f.msg.value;
 location.href='sms:+17606259562?&body='+encodeURIComponent(b);});
+(function(){var els=document.querySelectorAll('.rows li,.ticket,.mosaic figure,.steps li');if(!('IntersectionObserver' in window))return;
+els.forEach(function(e,i){e.classList.add('rv');e.style.transitionDelay=((i%3)*90)+'ms'});
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{rootMargin:'0px 0px -8% 0px'});
+els.forEach(function(e){io.observe(e)})})();
 </script>
 </body>
 </html>
