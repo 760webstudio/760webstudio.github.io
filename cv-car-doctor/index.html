@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>CV Car Doctor | Mobile Mechanic, Coachella Valley</title>
+<meta name="description" content="Carlos Trejo, mobile mechanic serving the Coachella Valley. House calls for your car: diagnostics, tune-ups, repairs and maintenance.">
+<meta property="og:title" content="CV Car Doctor">
+<meta property="og:description" content="House calls for your car. Mobile mechanic serving the Coachella Valley.">
+<meta property="og:image" content="https://760webstudio.github.io/cv-car-doctor/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@600;700&family=Public+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a straight-talking mechanic who calls himself the car doctor
+   IDEA: the page is a house call: intake chart, symptoms, diagnosis, treatment
+   COLOUR: scrubs teal #0e4d47, deep #08221f, chart paper #eef3f1, alert red #e5372f, monitor green #4ef0a5
+   TYPE: Archivo Narrow headlines, Public Sans text */
+:root{--scrub:#0e4d47;--deep:#08221f;--paper:#eef3f1;--ink:#0d1a18;--red:#e5372f;--pulse:#4ef0a5;--mute:#5d716d}
+*{box-sizing:border-box;margin:0;min-width:0}
+html,body{overflow-x:clip}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.6 "Public Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Archivo Narrow",Impact,sans-serif;font-weight:700;line-height:1;letter-spacing:-.01em;text-wrap:balance}
+a{color:inherit}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+:focus-visible{outline:3px solid var(--pulse);outline-offset:3px;border-radius:4px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:14px 24px;border-radius:10px;font:700 16px "Public Sans",sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:scale(.97)}
+.btn-red{background:var(--red);color:#fff}.btn-red:hover{background:#f24a41}
+.btn-line{box-shadow:inset 0 0 0 2px currentColor}
+.rv{opacity:0;transform:translateY(20px);transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .7s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<style>
+.demo{background:#000;color:#c9d3ca;font-size:13px;text-align:center;padding:7px 12px}
+.demo a{color:#fff;font-weight:700}
+.hero{background:var(--deep);color:#eaf4f1;position:relative;overflow:hidden}
+.top{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.mark{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 22px "Archivo Narrow",sans-serif;letter-spacing:.01em}
+.mark svg{width:34px;height:34px}
+.top a.ig{font-weight:700;text-decoration:none;opacity:.85}
+.hero .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:40px 0 90px}
+.hero h1{font-size:clamp(54px,7.6vw,112px);line-height:.92}
+.hero h1 em{font-style:normal;display:block;color:var(--pulse)}
+.hero p{font-size:20px;color:#b9cdc8;max-width:34ch;margin:24px 0 30px}
+.hero .row{display:flex;flex-wrap:wrap;gap:12px}
+.hero .btn-line{color:#eaf4f1}
+.monitor{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:4/5;max-height:620px;box-shadow:0 30px 80px rgba(0,0,0,.5);border:1px solid #1d4a44}
+.monitor img{width:100%;height:100%;object-fit:cover;filter:saturate(.9) contrast(1.05)}
+.monitor::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(8,34,31,.85))}
+.vitals{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:18px 20px}
+.vitals svg{width:100%;height:70px;display:block}
+.ekg{fill:none;stroke:var(--pulse);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 2.4s .4s cubic-bezier(.4,0,.2,1) forwards;filter:drop-shadow(0 0 6px rgba(78,240,165,.6))}
+@keyframes draw{to{stroke-dashoffset:0}}
+.vitals div{display:flex;justify-content:space-between;color:#d7ece6;font-weight:700;font-size:15px;margin-top:6px}
+.vitals b{color:var(--pulse)}
+@media (max-width:880px){.hero .grid{grid-template-columns:minmax(0,1fr);gap:34px;padding:20px 0 70px}.monitor{max-height:460px}.top a.ig{display:none}}
+</style>
+<div class="demo" role="note">Free website preview made for CV Car Doctor by <a href="https://760webstudio.github.io/">760 Web Studio</a></div>
+<header class="hero">
+ <div class="wrap">
+  <div class="top">
+   <a class="mark" href="#"><svg viewBox="0 0 40 40" fill="none" stroke="#4ef0a5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 6v10a8 8 0 0 0 16 0V6"/><path d="M18 24v4a7 7 0 0 0 14 0v-3"/><circle cx="32" cy="22" r="3"/></svg>CV Car Doctor</a>
+   <a class="ig" href="https://www.instagram.com/cvcardoctor_/">@cvcardoctor_</a>
+  </div>
+  <div class="grid">
+   <div>
+    <h1>House calls<em>for your car.</em></h1>
+    <p>Mobile mechanic serving the Coachella Valley. I come to you, find what's wrong, and fix it right in your driveway.</p>
+    <div class="row"><a class="btn btn-red" href="#checkup">Tell me what it's doing</a><a class="btn btn-line" href="https://ig.me/m/cvcardoctor_">DM to book</a></div>
+   </div>
+   <div class="monitor">
+    <img src="img/plug-hand.jpg" alt="Carlos holding a worn spark plug next to ignition coils">
+    <div class="vitals" aria-hidden="true">
+     <svg viewBox="0 0 600 70" preserveAspectRatio="none"><path class="ekg" d="M0 40 H140 L160 40 L172 14 L186 62 L198 30 L210 40 H330 L350 40 L362 8 L376 66 L388 28 L400 40 H600"/></svg>
+     <div><span>Patient: your car</span><span>Status: <b>back on the road</b></span></div>
+    </div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<style>
+.dx{padding:110px 0}
+.dx h2{font-size:clamp(40px,5vw,68px)}
+.dx .lead{color:var(--mute);max-width:46ch;margin-top:12px;font-size:18px}
+.chart{margin-top:48px;border-top:2px solid var(--ink)}
+.chart .r{display:grid;grid-template-columns:1.1fr 1.6fr .9fr;gap:24px;padding:26px 0;border-bottom:1px solid #c5d3cf;align-items:start}
+.chart h3{font-size:30px}
+.chart p{color:#33433f}
+.chart .tx{font-weight:700;color:var(--scrub);text-align:right}
+.chart .lbl{display:none}
+@media (max-width:760px){.chart .r{grid-template-columns:minmax(0,1fr);gap:6px}.chart .tx{text-align:left}}
+</style>
+<section class="dx"><div class="wrap">
+ <h2>Common diagnoses</h2>
+ <p class="lead">Most problems can be found and fixed where your car is parked. Here is what I see the most.</p>
+ <div class="chart">
+  <div class="r rv"><h3>Check engine light</h3><p>Scan it, find the real cause, and explain it in plain words before anything gets replaced.</p><span class="tx">Diagnostics</span></div>
+  <div class="r rv"><h3>Rough idle or misfire</h3><p>Worn spark plugs and bad coils are common. New plugs and coils get it running smooth again.</p><span class="tx">Tune-up</span></div>
+  <div class="r rv"><h3>Won't start or dies</h3><p>Battery, starter, fuel or sensor. I track it down on site so you don't need a tow.</p><span class="tx">Repair</span></div>
+  <div class="r rv"><h3>Due for service</h3><p>Oil, fluids, filters and the small stuff that keeps the big problems away.</p><span class="tx">Maintenance</span></div>
+ </div>
+</div></section>
+
+<style>
+.check{background:var(--scrub);color:#eaf4f1;padding:110px 0}
+.check .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:start}
+.check h2{font-size:clamp(40px,5vw,68px)}
+.check .lead{color:#bcd8d2;margin-top:14px;max-width:34ch;font-size:18px}
+.intake{background:var(--paper);color:var(--ink);border-radius:16px;padding:28px;box-shadow:0 30px 70px rgba(0,0,0,.3)}
+.intake h3{font-size:26px;display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--ink);padding-bottom:12px}
+.intake h3 span{font:500 14px "Public Sans",sans-serif;color:var(--mute)}
+fieldset{border:0;padding:0;margin:18px 0 0}
+legend{font-weight:700;font-size:15px;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips label{display:inline-flex;align-items:center;min-height:44px;padding:10px 16px;border-radius:999px;border:1.5px solid #b8c8c4;cursor:pointer;font-weight:500;transition:background .15s,border-color .15s,color .15s}
+.chips input:checked+label{background:var(--ink);border-color:var(--ink);color:#fff}
+.chips input:focus-visible+label{outline:3px solid var(--red);outline-offset:2px}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.f2 label,.full{display:grid;gap:6px;font-weight:700;font-size:15px}
+.full{margin-top:12px}
+input[type=text],textarea{font:inherit;font-size:16px;border:1.5px solid #b8c8c4;border-radius:10px;padding:12px;background:#fff;color:var(--ink)}
+input[type=text]:focus,textarea:focus{outline:none;border-color:var(--scrub)}
+.intake .btn{width:100%;margin-top:18px}
+.note{font-size:14px;color:var(--mute);margin-top:10px;min-height:1.4em}
+@media (max-width:880px){.check .wrap{grid-template-columns:minmax(0,1fr);gap:30px}.check{padding:80px 0}.f2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="check" id="checkup"><div class="wrap">
+ <div><h2>What's it doing?</h2><p class="lead">Pick the symptoms, add your car, and send it to me on Instagram. I'll get back to you with what I think it is and when I can come by.</p></div>
+ <form class="intake rv" id="q">
+  <h3>Car check-in <span>Takes 30 seconds</span></h3>
+  <fieldset><legend>Symptoms</legend><div class="chips" id="sym"></div></fieldset>
+  <div class="f2"><label>Your name<input type="text" name="n" required autocomplete="name"></label><label>Year, make, model<input type="text" name="c" required placeholder="2015 Silverado"></label></div>
+  <label class="full">Anything else?<textarea name="m" rows="2" placeholder="Started yesterday, worse when cold…"></textarea></label>
+  <button class="btn btn-red" type="submit">Copy and open Instagram DM</button>
+  <p class="note" id="note" role="status">Your message gets copied. Paste it in the DM to Carlos.</p>
+ </form>
+</div></section>
+
+<style>
+.work{padding:110px 0}
+.work h2{font-size:clamp(40px,5vw,68px)}
+.work .lead{color:var(--mute);margin-top:12px;max-width:44ch;font-size:18px}
+.g{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:280px 280px;gap:14px;margin-top:44px}
+.g figure{border-radius:14px;overflow:hidden;background:#cfdad6}
+.g figure:first-child{grid-row:span 2}
+.g img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.g figure:hover img{transform:scale(1.03)}
+.g .yt{grid-column:span 2;background:var(--deep);color:#eaf4f1;display:flex;flex-direction:column;justify-content:center;padding:30px;text-decoration:none}
+.yt h3{font-size:34px}
+.yt p{color:#b9cdc8;margin-top:8px}
+.yt span{margin-top:16px;font-weight:700;color:var(--pulse)}
+@media (max-width:860px){.g{grid-template-columns:1fr 1fr;grid-template-rows:auto}.g figure{aspect-ratio:4/5}.g figure:first-child{grid-row:auto;grid-column:span 2;aspect-ratio:1}.g .yt{grid-column:span 2}.work{padding:80px 0}}
+</style>
+<section class="work"><div class="wrap">
+ <h2>From the driveway</h2>
+ <p class="lead">Real jobs around the valley. No shop needed.</p>
+ <div class="g">
+  <figure class="rv"><img src="img/mini.jpg" alt="Mini Cooper with the hood open during a repair at night" loading="lazy"></figure>
+  <figure class="rv"><img src="img/plugs.jpg" alt="Old spark plugs pulled from an engine" loading="lazy"></figure>
+  <figure class="rv"><img src="img/challenger.jpg" alt="Purple Dodge Challenger with the hood up in a parking lot" loading="lazy"></figure>
+  <a class="yt rv" href="https://youtube.com/@cvcardoctor"><h3>Watch the work on YouTube</h3><p>See real repairs from start to finish on the CV Car Doctor channel.</p><span>youtube.com/@cvcardoctor</span></a>
+ </div>
+</div></section>
+
+<style>
+.cta{background:var(--deep);color:#eaf4f1;padding:90px 0;text-align:left}
+.cta .wrap{display:flex;flex-wrap:wrap;gap:30px;justify-content:space-between;align-items:center}
+.cta h2{font-size:clamp(40px,5.4vw,76px);max-width:14ch}
+.cta .btn{font-size:18px}
+footer{background:#051614;color:#8aa6a0;font-size:14px;padding:24px 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+</style>
+<section class="cta"><div class="wrap">
+ <h2>Car acting up? I'll come to you.</h2>
+ <a class="btn btn-red" href="https://ig.me/m/cvcardoctor_">DM Carlos to book</a>
+</div></section>
+<footer><div class="wrap"><span>CV Car Doctor, Carlos Trejo. Mobile mechanic, Coachella Valley.</span><span>Website preview by <a href="https://760webstudio.github.io/">760 Web Studio</a></span></div></footer>
+
+<script>
+{
+const S=['Check engine light','Won\'t start','Rough idle','Shaking','Overheating','Brakes squeak','AC not cold','Leaking','Needs service'];
+document.getElementById('sym').innerHTML=S.map((s,i)=>`<input type="checkbox" id="s${i}" value="${s}"><label for="s${i}">${s}</label>`).join('');
+const f=document.getElementById('q'),note=document.getElementById('note');
+f.addEventListener('submit',async e=>{e.preventDefault();
+ const sy=[...f.querySelectorAll('#sym input:checked')].map(x=>x.value);
+ const msg=`Hi Carlos, this is ${f.n.value}. My car: ${f.c.value}.${sy.length?' Symptoms: '+sy.join(', ')+'.':''}${f.m.value?' '+f.m.value:''} When can you come by?`;
+ try{await navigator.clipboard.writeText(msg);note.textContent='Copied. Paste it in the DM to Carlos.'}catch(err){note.textContent='Copy this into the DM: '+msg}
+ window.open('https://ig.me/m/cvcardoctor_','_blank','noopener')});
+const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{rootMargin:'0px 0px -8% 0px'}):null;
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*80+'ms';io?io.observe(el):el.classList.add('in')});
+}
+</script>
+</body>
+</html>
