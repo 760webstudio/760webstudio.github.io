@@ -38,26 +38,29 @@ a{color:inherit}
 .demo{background:#000;color:#c9d3ca;font-size:13px;text-align:center;padding:7px 12px}
 .demo a{color:#fff;font-weight:700}
 .hero{background:var(--deep);color:#eaf4f1;position:relative;overflow:hidden}
-.top{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.hero>.wrap{position:static}
+.top{display:flex;justify-content:space-between;align-items:center;padding:22px 0;position:relative;z-index:3}
 .mark{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 22px "Archivo Narrow",sans-serif;letter-spacing:.01em}
 .mark svg{width:34px;height:34px}
 .top a.ig{font-weight:700;text-decoration:none;opacity:.85}
-.hero .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:40px 0 90px}
+.hero .grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding:40px 0 90px;min-height:calc(100svh - 120px)}
+.hero .grid>div:first-child{position:relative;z-index:2}
 .hero h1{font-size:clamp(54px,7.6vw,112px);line-height:.92}
 .hero h1 em{font-style:normal;display:block;color:var(--pulse)}
 .hero p{font-size:20px;color:#b9cdc8;max-width:34ch;margin:24px 0 30px}
 .hero .row{display:flex;flex-wrap:wrap;gap:12px}
 .hero .btn-line{color:#eaf4f1}
-.monitor{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:4/5;max-height:620px;box-shadow:0 30px 80px rgba(0,0,0,.5);border:1px solid #1d4a44}
+.monitor{position:absolute;top:0;right:0;bottom:0;width:50vw;overflow:hidden}
+.monitor::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,var(--deep) 0,rgba(8,34,31,.35) 30%,transparent 60%)}
 .monitor img{width:100%;height:100%;object-fit:cover;filter:saturate(.9) contrast(1.05)}
 .monitor::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(8,34,31,.85))}
-.vitals{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:18px 20px}
+.vitals{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:22px max(20px,calc((100vw - 1160px)/2)) 30px 40px}
 .vitals svg{width:100%;height:70px;display:block}
 .ekg{fill:none;stroke:var(--pulse);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 2.4s .4s cubic-bezier(.4,0,.2,1) forwards;filter:drop-shadow(0 0 6px rgba(78,240,165,.6))}
 @keyframes draw{to{stroke-dashoffset:0}}
 .vitals div{display:flex;justify-content:space-between;color:#d7ece6;font-weight:700;font-size:15px;margin-top:6px}
 .vitals b{color:var(--pulse)}
-@media (max-width:880px){.hero .grid{grid-template-columns:minmax(0,1fr);gap:34px;padding:20px 0 70px}.monitor{max-height:460px}.top a.ig{display:none}}
+@media (max-width:880px){.hero .grid{grid-template-columns:minmax(0,1fr);gap:34px;padding:20px 0 70px;min-height:0}.monitor{position:relative;width:auto;height:440px;border-radius:16px;margin:0 -0px}.monitor::before{background:none}.vitals{padding:16px 18px}.top a.ig{display:none}}
 </style>
 <div class="demo" role="note">Free website preview made for CV Car Doctor by <a href="https://760webstudio.github.io/">760 Web Studio</a></div>
 <header class="hero">
