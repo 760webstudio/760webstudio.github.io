@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Shine N Go Mobile Detail | We bring the shine to you, Coachella Valley</title>
+<meta name="description" content="Mobile car detailing across the Coachella Valley. Full details, washes, clay bar, wax and buff, at your home or at work. Call or text (760) 351-6726.">
+<meta property="og:title" content="Shine N Go Mobile Detail">
+<meta property="og:description" content="We bring the shine to you. At your home or at your job, anywhere in the Coachella Valley.">
+<meta property="og:image" content="https://760webstudio.github.io/shine-n-go/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,500;1,9..144,700&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* IDEA: foam on, shine off. The hero car is covered in soap; you rinse it with your cursor or finger.
+   COLOUR: lacquer #07090c, chrome #c8ced6, foam #f4f6f8, bubble blue #49b6ff, sky #1f6fd1
+   TYPE: Fraunces italic (showroom, old-Cadillac curves) + Manrope */
+:root{--ink:#07090c;--panel:#10141a;--line:#232a33;--chrome:#c8ced6;--foam:#f4f6f8;--blue:#49b6ff;--mute:#8d96a3}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html,body{overflow-x:clip}
+body{background:var(--ink);color:var(--foam);font:400 17px/1.6 Manrope,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:.98;letter-spacing:-.02em;text-wrap:balance}
+h1 em,h2 em{font-style:italic;font-weight:500}
+.wrap{width:min(1220px,100% - 40px);margin-inline:auto}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 24px;border-radius:999px;font:700 16px Manrope,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .15s,background .15s,box-shadow .15s}
+.btn:active{transform:scale(.97)}
+.btn-foam{background:var(--foam);color:var(--ink)}.btn-foam:hover{background:#fff;box-shadow:0 0 0 6px #ffffff1f}
+.btn-line{box-shadow:inset 0 0 0 1.5px #ffffff40;color:#fff}.btn-line:hover{box-shadow:inset 0 0 0 1.5px #fff}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+.demo{background:#000;color:#8a919b;font-size:13px;text-align:center;padding:7px 12px}
+.demo a{color:#fff;font-weight:700}
+
+/* nav */
+.nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0}
+.logo{font:italic 700 26px/1 Fraunces,serif;text-decoration:none;letter-spacing:-.01em}
+.logo span{color:var(--blue)}
+.nav .r{display:flex;align-items:center;gap:10px}
+.lang{all:unset;cursor:pointer;font-weight:700;font-size:14px;padding:10px 14px;border-radius:999px;box-shadow:inset 0 0 0 1.5px var(--line);color:var(--chrome)}
+.lang:hover{box-shadow:inset 0 0 0 1.5px #fff}
+.lang:focus-visible{outline:3px solid var(--blue)}
+.nav .btn{min-height:44px;padding:0 18px;font-size:15px}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.92fr);gap:56px;align-items:center;padding:30px 0 90px}
+.hero h1{font-size:clamp(56px,7.6vw,118px)}
+.hero h1 em{display:block;color:var(--blue)}
+.hero .lead{font-size:19px;color:#c3c9d1;max-width:36ch;margin-top:24px}
+.hero .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.where{display:flex;flex-wrap:wrap;gap:8px;margin-top:34px;color:var(--mute);font-size:14px;font-weight:500}
+.where b{color:var(--foam);font-weight:700}
+.car{position:relative;border-radius:30px;overflow:hidden;height:min(740px,calc(100svh - 150px));min-height:520px;background:#1a1f26;box-shadow:0 40px 80px -30px #000}
+.car img{width:100%;height:100%;object-fit:cover;object-position:50% 70%}
+.car canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:none}
+.cursor{position:absolute;width:90px;height:90px;border-radius:50%;border:1.5px solid #ffffffaa;pointer-events:none;translate:-50% -50%;opacity:0;transition:opacity .2s;background:radial-gradient(circle,#ffffff22,transparent 70%)}
+.car:hover .cursor{opacity:1}
+.hint{color:#fff;border:0;font-family:inherit;cursor:pointer;position:absolute;left:50%;bottom:18px;translate:-50% 0;background:#07090ccc;backdrop-filter:blur(10px);border-radius:999px;padding:9px 16px 9px 12px;font-size:14px;font-weight:700;display:flex;align-items:center;gap:10px;white-space:nowrap;transition:opacity .4s}
+.hint i{width:22px;height:22px;border-radius:50%;background:var(--blue);display:grid;place-items:center;font-style:normal;font-size:12px;color:#00131f;animation:nudge 1.4s ease-in-out infinite}
+@keyframes nudge{50%{transform:translateX(6px)}}
+.hint.gone{opacity:0;pointer-events:none}
+.car .tag{position:absolute;left:16px;top:16px;background:#07090ccc;backdrop-filter:blur(10px);border-radius:999px;padding:6px 13px;font-size:13px;font-weight:700;opacity:0;transition:opacity .6s}
+.car.clean .tag{opacity:1}
+@media (max-width:860px){.hero{grid-template-columns:minmax(0,1fr);gap:36px;padding-bottom:70px}.car{height:auto;min-height:0;aspect-ratio:4/5}.nav .btn{display:none}}
+
+/* marquee */
+.band{border-block:1px solid var(--line);overflow:hidden;padding:20px 0;white-space:nowrap}
+.band div{display:inline-flex;gap:44px;animation:slide 34s linear infinite;font:italic 500 clamp(24px,3vw,38px)/1 Fraunces,serif;color:var(--chrome)}
+.band span::after{content:"🫧";margin-left:44px;font-style:normal;font-size:.7em}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* foam to finish */
+.ff{padding:120px 0}
+.ff .head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+.ff h2{font-size:clamp(46px,6vw,92px)}
+.ff .head p{color:var(--mute);max-width:34ch}
+.pairs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:48px}
+.pair{position:relative}
+.pair button{all:unset;box-sizing:border-box;display:block;width:100%;cursor:pointer;border-radius:24px;overflow:hidden;aspect-ratio:3/4;position:relative;background:#1a1f26}
+.pair button:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.pair img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pair .after{clip-path:inset(0 0 100% 0);transition:clip-path .9s cubic-bezier(.7,0,.2,1)}
+.pair button[aria-pressed=true] .after{clip-path:inset(0 0 0 0)}
+.pair .lbl{position:absolute;left:14px;bottom:14px;background:#07090ccc;backdrop-filter:blur(10px);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:700;display:flex;gap:8px;align-items:center}
+.pair .lbl i{width:8px;height:8px;border-radius:50%;background:#f0b44c}
+.pair button[aria-pressed=true] .lbl i{background:var(--blue)}
+.pair figcaption{display:flex;justify-content:space-between;margin-top:12px;font-size:15px}
+.pair figcaption span{color:var(--mute)}
+@media (max-width:860px){.pairs{grid-template-columns:minmax(0,1fr);gap:30px}.ff{padding:90px 0}.pair button{aspect-ratio:4/5}}
+
+/* services */
+.svc{padding:40px 0 120px}
+.svc .grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:60px;align-items:start}
+.svc h2{font-size:clamp(46px,6vw,92px);position:sticky;top:30px}
+.svc ul{list-style:none;border-top:1px solid var(--line)}
+.svc li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:baseline;padding:24px 0;border-bottom:1px solid var(--line)}
+.svc li h3{font-size:clamp(24px,2.6vw,34px);font-style:italic;font-weight:500}
+.svc li p{color:var(--mute);font-size:15px;margin-top:4px}
+.svc li b{font-size:14px;color:var(--blue);white-space:nowrap}
+.svc .photo{margin-top:34px;border-radius:24px;overflow:hidden;aspect-ratio:16/10}
+.svc .photo img{width:100%;height:100%;object-fit:cover;object-position:50% 70%}
+@media (max-width:860px){.svc .grid{grid-template-columns:minmax(0,1fr);gap:30px}.svc h2{position:static}}
+
+/* booking */
+.book{padding:110px 0;background:var(--foam);color:var(--ink);border-radius:40px 40px 0 0}
+.book .grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:60px}
+.book h2{font-size:clamp(46px,6vw,92px)}
+.book h2 em{color:#1677d2}
+.book .lead{margin-top:18px;font-size:19px;color:#3b4350;max-width:34ch}
+.book .num{display:inline-block;margin-top:30px;font:italic 700 clamp(34px,4vw,54px)/1 Fraunces,serif;text-decoration:none}
+.book .es{margin-top:10px;color:#5b6472;font-weight:500}
+form{display:grid;gap:22px;background:#fff;border-radius:28px;padding:28px;box-shadow:0 30px 60px -30px #0b1a2e55}
+fieldset{border:0;display:grid;gap:10px}
+legend,label{font-weight:800;font-size:14px;color:#1d232b}
+legend{margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{font:600 15px Manrope,sans-serif;color:var(--ink);background:#eef1f4;border:1.5px solid transparent;border-radius:999px;padding:11px 16px;cursor:pointer;transition:background .15s,border-color .15s}
+.chips button:hover{background:#e2e7ec}
+.chips button[aria-pressed=true]{background:var(--ink);color:#fff}
+label{display:grid;gap:8px}
+input{font:inherit;color:var(--ink);background:#eef1f4;border:1.5px solid transparent;border-radius:14px;padding:13px 14px;width:100%}
+input:focus{outline:2px solid #1677d2;background:#fff}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form .btn{width:100%;background:var(--ink);color:#fff}
+form .btn:hover{background:#1b222b}
+.note{color:#5b6472;font-size:14px;margin-top:-8px}
+.sum{font-weight:700;min-height:1.5em;color:#1677d2}
+@media (max-width:860px){.book .grid{grid-template-columns:minmax(0,1fr);gap:40px}.book{padding:80px 0}}
+@media (max-width:440px){.two{grid-template-columns:minmax(0,1fr)}form{padding:20px}}
+
+footer{background:var(--foam);color:#5b6472;padding:20px 0 100px;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;border-top:1px solid #dde2e7;padding-top:22px}
+.mbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:20;display:none;gap:10px}
+.mbar .btn{flex:1;box-shadow:0 10px 30px #0007}
+@media (max-width:760px){.mbar{display:flex}}
+</style>
+</head>
+<body>
+<div class="demo" role="note">Free website preview made for Shine N Go by <a href="https://760webstudio.github.io/">760 Web Studio</a></div>
+
+<header class="wrap">
+ <nav class="nav"><a class="logo" href="#top">Shine <span>N</span> Go</a>
+  <div class="r"><button class="lang" id="lang" type="button" aria-label="Ver en español">ES</button><a class="btn btn-foam" href="sms:+17603516726" data-i="nav">Text (760) 351-6726</a></div></nav>
+ <section class="hero" id="top">
+  <div>
+   <h1><span data-i="h1a">We bring</span> <em data-i="h1b">the shine to you.</em></h1>
+   <p class="lead" data-i="lead">Mobile detailing anywhere in the Coachella Valley. Full details, regular washes, clay bar, wax and buff, done in your driveway or outside your job.</p>
+   <div class="row"><a class="btn btn-foam" href="#book" data-i="cta1">Book a detail</a><a class="btn btn-line" href="tel:+17603516726" data-i="cta2">Call now</a></div>
+   <p class="where"><b data-i="w1">We come to you:</b> <span>Indio · La Quinta · Coachella · Palm Desert · Palm Springs</span></p>
+  </div>
+  <div class="car rv" id="car">
+   <img src="img/caddy.jpg" alt="1959 Cadillac with a mirror shine, detailed in a Palm Springs driveway">
+   <canvas id="foam" aria-hidden="true"></canvas>
+   <span class="cursor" id="cur"></span>
+   <span class="tag" data-i="tag">1959 Cadillac, Palm Springs</span>
+   <button class="hint" id="hint" type="button"><i aria-hidden="true">→</i><span data-i="hint">Rinse it. Drag across the foam</span></button>
+  </div>
+ </section>
+</header>
+
+<div class="band" aria-hidden="true"><div id="band"></div></div>
+
+<main>
+<section class="ff"><div class="wrap">
+ <div class="head"><h2 class="rv"><span data-i="ffa">Foam to</span> <em data-i="ffb">finish.</em></h2><p class="rv" data-i="ffp">Real cars from real driveways. Tap a photo to see how it left.</p></div>
+ <div class="pairs">
+  <figure class="pair rv"><button type="button" aria-pressed="false" aria-label="Show the finished Cadillac"><img src="img/caddy-foam.jpg" alt="Classic Cadillac covered in foam" loading="lazy"><img class="after" src="img/caddy.jpg" alt="The same Cadillac after the detail, shining" loading="lazy"><span class="lbl"><i></i><span data-i="tap">Tap to rinse</span></span></button><figcaption><b>’59 Cadillac</b><span data-i="c1">Showroom detail</span></figcaption></figure>
+  <figure class="pair rv"><button type="button" aria-pressed="false" aria-label="Show the finished Charger"><img src="img/charger-foam.jpg" alt="Dodge Charger covered in foam in a driveway" loading="lazy"><img class="after" src="img/charger.jpg" alt="The same red Charger SRT after the wash, glossy" loading="lazy"><span class="lbl"><i></i><span data-i="tap">Tap to rinse</span></span></button><figcaption><b>Charger SRT</b><span data-i="c2">Foam wash + shine</span></figcaption></figure>
+  <figure class="pair rv"><button type="button" aria-pressed="false" aria-label="Show the cleaned Gladiator interior"><img src="img/int-before.jpg" alt="Jeep Gladiator interior with sand on the floor mats" loading="lazy"><img class="after" src="img/int-after.jpg" alt="The same interior after a deep clean" loading="lazy"><span class="lbl"><i></i><span data-i="tap">Tap to rinse</span></span></button><figcaption><b>Jeep Gladiator</b><span data-i="c3">Interior deep clean</span></figcaption></figure>
+ </div>
+</div></section>
+
+<section class="svc"><div class="wrap grid">
+ <h2 class="rv"><span data-i="sa">What we</span> <em data-i="sb">do.</em></h2>
+ <div>
+  <ul>
+   <li><div><h3 data-i="s1">Full detail</h3><p data-i="s1p">Inside and out, top to bottom. The works.</p></div><b data-i="pop">Most booked</b></li>
+   <li><div><h3 data-i="s2">Regular wash</h3><p data-i="s2p">Hand wash, wheels and tires, a fresh look between details.</p></div></li>
+   <li><div><h3 data-i="s3">Interior deep clean</h3><p data-i="s3p">Sand, crumbs, pet hair, spills. Floors, seats, dash and jambs.</p></div></li>
+   <li><div><h3 data-i="s4">Clay bar, wax and buff</h3><p data-i="s4p">Pulls out the grit and leaves paint smooth and glossy.</p></div></li>
+   <li><div><h3 data-i="s5">Showroom detail</h3><p data-i="s5p">For classics, sports cars and anything you're proud of.</p></div></li>
+   <li><div><h3 data-i="s6">Engine and dust guard</h3><p data-i="s6p">Engine bay cleaning and dust guard protection for desert driving.</p></div></li>
+  </ul>
+  <div class="photo rv"><img src="img/bmw.jpg" alt="Yellow BMW M4 freshly detailed in a desert driveway" loading="lazy"></div>
+ </div>
+</div></section>
+
+<section class="book" id="book"><div class="wrap grid">
+ <div>
+  <h2><span data-i="ba">Where's</span> <em data-i="bb">the car?</em></h2>
+  <p class="lead" data-i="bl">Home, work, wherever it's parked. Pick the basics and it texts us. We'll text back with a time and a price.</p>
+  <a class="num" href="tel:+17603516726">(760) 351-6726</a>
+  <p class="es">English · Se habla español</p>
+ </div>
+ <form id="f" novalidate>
+  <fieldset><legend data-i="l1">Where</legend><div class="chips" data-g="where"><button type="button" aria-pressed="false" data-v="at my house" data-i="o1">At home</button><button type="button" aria-pressed="false" data-v="at my job" data-i="o2">At work</button><button type="button" aria-pressed="false" data-v="somewhere else" data-i="o3">Somewhere else</button></div></fieldset>
+  <fieldset><legend data-i="l2">What it needs</legend><div class="chips" data-g="need"><button type="button" aria-pressed="false" data-v="a full detail" data-i="s1">Full detail</button><button type="button" aria-pressed="false" data-v="a regular wash" data-i="s2">Regular wash</button><button type="button" aria-pressed="false" data-v="an interior clean" data-i="o4">Interior</button><button type="button" aria-pressed="false" data-v="clay bar, wax and buff" data-i="o5">Clay, wax, buff</button></div></fieldset>
+  <div class="two"><label><span data-i="l3">Vehicle</span><input name="car" placeholder="2024 Tacoma" autocomplete="off"></label><label><span data-i="l4">City</span><input name="city" placeholder="Indio" autocomplete="address-level2"></label></div>
+  <p class="sum" id="sum" aria-live="polite"></p>
+  <button class="btn" type="submit" data-i="send">Text Shine N Go</button>
+  <p class="note" data-i="note">Opens your text app with your message filled in. Add a photo of the car if you can.</p>
+ </form>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Shine N Go Mobile Detail · Coachella Valley · @sng.mobiledetail</span><span data-i="by">Website preview by <a href="https://760webstudio.github.io/">760 Web Studio</a></span></div></footer>
+<div class="mbar"><a class="btn btn-foam" href="#book" data-i="cta1">Book a detail</a><a class="btn btn-line" style="background:#10141aee" href="tel:+17603516726" data-i="cta2">Call now</a></div>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ---------- foam you can rinse ---------- */
+const car=$('car'),cv=$('foam'),cx=cv.getContext('2d'),cur=$('cur'),hint=$('hint');
+let W,H,dpr,done=false,last=null;
+function paintFoam(){dpr=Math.min(devicePixelRatio||1,2);W=car.clientWidth;H=car.clientHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);
+ cx.globalCompositeOperation='source-over';
+ const g=cx.createLinearGradient(0,0,0,H);g.addColorStop(0,'rgba(250,251,252,.93)');g.addColorStop(1,'rgba(228,233,238,.97)');cx.fillStyle=g;cx.fillRect(0,0,W,H);
+ let s=7;const r=()=>(s=(s*16807)%2147483647)/2147483647;
+ for(let i=0;i<W*H/260;i++){const x=r()*W,y=r()*H,rad=1.5+r()*r()*16;
+  cx.beginPath();cx.arc(x,y,rad,0,7);cx.fillStyle=`rgba(255,255,255,${.4+r()*.5})`;cx.fill();
+  cx.lineWidth=.8;cx.strokeStyle=`rgba(150,165,180,${.18+r()*.25})`;cx.stroke();
+  if(r()>.6){cx.beginPath();cx.arc(x-rad*.35,y-rad*.35,rad*.28,0,7);cx.fillStyle='rgba(255,255,255,.95)';cx.fill()}}
+ for(let i=0;i<26;i++){const x=r()*W,y=H*(.45+r()*.4),h=40+r()*120;const dg=cx.createLinearGradient(0,y,0,y+h);dg.addColorStop(0,'rgba(120,135,150,.0)');dg.addColorStop(.5,'rgba(120,135,150,.16)');dg.addColorStop(1,'rgba(120,135,150,0)');cx.fillStyle=dg;cx.fillRect(x,y,2+r()*3,h)}
+}
+function rinse(x,y,R){cx.globalCompositeOperation='destination-out';const g=cx.createRadialGradient(x,y,0,x,y,R);g.addColorStop(0,'rgba(0,0,0,1)');g.addColorStop(.6,'rgba(0,0,0,.85)');g.addColorStop(1,'rgba(0,0,0,0)');cx.fillStyle=g;cx.beginPath();cx.arc(x,y,R,0,7);cx.fill()}
+function stroke(a,b,R){const d=Math.hypot(b.x-a.x,b.y-a.y),n=Math.max(1,d/(R*.25));for(let i=0;i<=n;i++)rinse(a.x+(b.x-a.x)*i/n,a.y+(b.y-a.y)*i/n,R)}
+function cleared(){const d=cx.getImageData(0,0,cv.width,cv.height).data;let c=0,t=0;for(let i=3;i<d.length;i+=4*97){t++;if(d[i]<60)c++}return c/t}
+function finish(){if(done)return;done=true;hint.classList.add('gone');car.classList.add('clean');cv.style.transition='opacity .8s';cv.style.opacity='0';setTimeout(()=>cv.style.display='none',850)}
+let checkT;const check=()=>{clearTimeout(checkT);checkT=setTimeout(()=>{if(cleared()>.55)finish()},120)};
+function pos(e){const b=cv.getBoundingClientRect();return{x:e.clientX-b.left,y:e.clientY-b.top}}
+cv.addEventListener('pointermove',e=>{const p=pos(e);cur.style.left=p.x+'px';cur.style.top=p.y+'px';if(done)return;
+ if(e.pointerType==='mouse'||e.buttons){const R=Math.max(42,W*.11);stroke(last||p,p,R);last=p;hint.classList.add('gone');check()}});
+cv.addEventListener('pointerleave',()=>last=null);cv.addEventListener('pointerup',()=>last=null);
+hint.addEventListener('click',()=>{autoRinse(true)});
+function autoRinse(all){hint.classList.add('gone');const R=Math.max(46,W*.12),rows=all?Math.ceil(H/(R*1.2)):1;let t0=null;const dur=all?1600:1300;let prev=null;
+ const go=ts=>{if(!t0)t0=ts;const k=Math.min(1,(ts-t0)/dur);
+  if(all){const total=k*rows;const row=Math.floor(total),f=total-row;const y=(row+.5)*R*1.2,x=(row%2?1-f:f)*W;const p={x,y};stroke(prev&&Math.abs(prev.y-y)<1?prev:p,p,R);prev=p}
+  else{const x=k*W*1.1-W*.05,y=H*.42+Math.sin(k*Math.PI*2.2)*H*.08;const p={x,y};stroke(prev||p,p,R*.9);prev=p}
+  if(k<1)requestAnimationFrame(go);else if(all)finish()};requestAnimationFrame(go)}
+if(RM){cv.style.display='none';hint.classList.add('gone');car.classList.add('clean')}
+else{paintFoam();const io=new IntersectionObserver(es=>{if(es[0].isIntersecting){setTimeout(()=>autoRinse(false),700);io.disconnect()}},{threshold:.5});io.observe(car)}
+let rz;addEventListener('resize',()=>{if(done||RM)return;clearTimeout(rz);rz=setTimeout(paintFoam,200)});
+
+/* ---------- foam to finish cards ---------- */
+document.querySelectorAll('.pair button').forEach(b=>b.addEventListener('click',()=>{const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);b.querySelector('[data-i=tap]').textContent=T[on?'done':'tap']}));
+
+/* ---------- booking ---------- */
+const pick={where:null,need:null};
+document.querySelectorAll('.chips').forEach(g=>g.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));pick[g.dataset.g]=b.dataset.v;sum()}));
+function msg(f){let m=`Hi Shine N Go, I'd like ${pick.need||'a detail'}`;if(pick.where)m+=` ${pick.where}`;if(f.city.value.trim())m+=` in ${f.city.value.trim()}`;m+='.';if(f.car.value.trim())m+=` It's a ${f.car.value.trim()}.`;return m+' When are you available?'}
+function sum(){$('sum').textContent=pick.need||pick.where?msg($('f')):''}
+$('f').addEventListener('input',sum);
+$('f').addEventListener('submit',e=>{e.preventDefault();location.href='sms:+17603516726?&body='+encodeURIComponent(msg(e.target))});
+
+/* ---------- marquee ---------- */
+const words=['Full details','Regular washes','Clay bar','Wax and buff','Interior deep cleans','Engine bays','Dust guard'];
+$('band').innerHTML=[...words,...words].map(w=>`<span>${w}</span>`).join('');
+
+/* ---------- English / Español ---------- */
+const ES={nav:'Texto (760) 351-6726',h1a:'Llevamos',h1b:'el brillo hasta ti.',lead:'Detallado móvil en todo el Valle de Coachella. Detallado completo, lavados, clay bar, cera y pulido, en tu casa o afuera de tu trabajo.',cta1:'Agendar',cta2:'Llamar',w1:'Vamos a ti:',tag:'Cadillac 1959, Palm Springs',hint:'Enjuágalo. Desliza sobre la espuma',ffa:'De espuma a',ffb:'brillo.',ffp:'Carros reales de entradas reales. Toca una foto para ver cómo quedó.',tap:'Toca para enjuagar',done:'Así quedó',c1:'Detallado de exhibición',c2:'Lavado con espuma + brillo',c3:'Limpieza profunda interior',sa:'Lo que',sb:'hacemos.',s1:'Detallado completo',s1p:'Por dentro y por fuera. Todo.',pop:'El más pedido',s2:'Lavado regular',s2p:'Lavado a mano, rines y llantas, para verse bien entre detallados.',s3:'Limpieza interior profunda',s3p:'Arena, migajas, pelo de mascota, derrames. Pisos, asientos, tablero.',s4:'Clay bar, cera y pulido',s4p:'Quita la suciedad y deja la pintura lisa y brillante.',s5:'Detallado de exhibición',s5p:'Para clásicos, deportivos y todo lo que te enorgullece.',s6:'Motor y protección de polvo',s6p:'Limpieza de motor y protección contra el polvo del desierto.',ba:'¿Dónde está',bb:'el carro?',bl:'Casa, trabajo, donde esté. Escoge lo básico y nos manda un texto. Te contestamos con hora y precio.',l1:'Dónde',o1:'En casa',o2:'En el trabajo',o3:'En otro lugar',l2:'Qué necesita',o4:'Interior',o5:'Clay, cera, pulido',l3:'Vehículo',l4:'Ciudad',send:'Mandar texto a Shine N Go',note:'Abre tu app de mensajes con todo listo. Manda una foto del carro si puedes.'};
+const EN={};document.querySelectorAll('[data-i]').forEach(el=>{if(!(el.dataset.i in EN))EN[el.dataset.i]=el.innerHTML});EN.done='Fresh off the hose';
+let T=EN,es=false;
+$('lang').addEventListener('click',()=>{es=!es;T=es?{...EN,...ES}:EN;document.documentElement.lang=es?'es':'en';
+ document.querySelectorAll('[data-i]').forEach(el=>{const k=el.dataset.i;if(k==='tap'){const on=el.closest('button').getAttribute('aria-pressed')==='true';el.textContent=T[on?'done':'tap']}else if(T[k]!=null)el.innerHTML=T[k]});
+ $('lang').textContent=es?'EN':'ES';$('lang').setAttribute('aria-label',es?'View in English':'Ver en español')});
+
+/* ---------- reveals ---------- */
+const ro='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');ro.unobserve(x.target)}}),{rootMargin:'0px 0px -8% 0px'}):null;
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%3)*90+'ms';ro?ro.observe(el):el.classList.add('in')});
+}
+</script>
+</body>
+</html>
