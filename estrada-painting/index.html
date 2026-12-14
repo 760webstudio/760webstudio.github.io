@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Estrada Painting &amp; Drywall · Coachella Valley Painting Contractor</title>
+<meta name="description" content="Interior and exterior painting and drywall repair for homes and businesses across the Coachella Valley. 4.8 stars on Google. Call or text Tom for a free estimate: (760) 574-4025.">
+<meta name="theme-color" content="#16202a">
+<meta property="og:title" content="Estrada Painting & Drywall">
+<meta property="og:description" content="Painting and drywall for homes and businesses across the Coachella Valley. Free estimates: (760) 574-4025.">
+<meta property="og:image" content="img/commercial.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..110,400..800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#16202a;--ink2:#3b4651;--mute:#66717c;--line:#e3e6e8;--stone:#f3f4f2;--white:#fff;--tape:#2f6fd6;--tape-dk:#2158b5;--star:#f0a924;--r:14px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:"Archivo",system-ui,sans-serif;font-variation-settings:"wdth" 100;color:var(--ink);background:var(--white);line-height:1.6;font-size:17px}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--tape);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-variation-settings:"wdth" 82;letter-spacing:-.015em;line-height:1.02}
+h2{font-size:clamp(34px,4.4vw,54px);font-weight:750}
+.lead{color:var(--mute);font-size:18px;max-width:38em;margin-top:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:10px;padding:14px 22px;font-weight:650;font-size:16px;text-decoration:none;cursor:pointer;transition:background .2s,color .2s,box-shadow .2s}
+.btn svg{width:18px;height:18px}
+.btn-main{background:var(--tape);color:#fff}
+.btn-main:hover{background:var(--tape-dk)}
+.btn-out{box-shadow:inset 0 0 0 1.5px var(--line);background:#fff}
+.btn-out:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
+
+.top{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .2s}
+.top.scrolled{border-color:var(--line)}
+.top .wrap{display:flex;align-items:center;gap:28px;height:72px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
+.logo i{width:38px;height:38px;border-radius:9px;background:var(--ink);position:relative;overflow:hidden;flex:none}
+.logo i::after{content:"";position:absolute;left:-4px;right:-4px;top:15px;height:9px;background:var(--tape);transform:rotate(-12deg)}
+.logo b{display:block;font-size:19px;font-weight:800;font-variation-settings:"wdth" 85;line-height:1.05}
+.logo span{display:block;font-size:12.5px;color:var(--mute);line-height:1.2}
+.links{display:flex;gap:26px;font-size:15.5px}
+.links a{text-decoration:none;color:var(--ink2)}
+.links a:hover{color:var(--ink)}
+
+.hero{padding:56px 0 72px}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.02fr;gap:56px;align-items:center}
+.rating{display:inline-flex;align-items:center;gap:10px;font-size:14.5px;color:var(--ink2);padding:7px 14px 7px 10px;border:1px solid var(--line);border-radius:999px}
+.stars{color:var(--star);letter-spacing:1px;font-size:15px}
+.hero h1{margin-top:22px;font-size:clamp(44px,5.6vw,74px);font-weight:780}
+.hero h1 em{font-style:normal;position:relative;white-space:nowrap;z-index:0}
+.hero h1 em::after{content:"";position:absolute;left:-.04em;right:-.04em;bottom:.08em;height:.24em;background:rgba(47,111,214,.22);z-index:-1;border-radius:2px}
+.hero p.sub{margin-top:20px;font-size:19px;color:var(--ink2);max-width:31em}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero .note{margin-top:16px;font-size:14px;color:var(--mute)}
+.photo-stack{position:relative;padding:0 0 46px 46px}
+.photo-stack .main{border-radius:var(--r);overflow:hidden;aspect-ratio:1/1;box-shadow:0 30px 60px -30px rgba(22,32,42,.45)}
+.photo-stack .main img{width:100%;height:100%;object-fit:cover}
+.photo-stack .inset{position:absolute;left:0;bottom:0;width:46%;border-radius:12px;overflow:hidden;border:6px solid #fff;box-shadow:0 20px 40px -20px rgba(22,32,42,.5);aspect-ratio:4/3}
+.photo-stack .inset img{width:100%;height:100%;object-fit:cover}
+.photo-stack .tag{position:absolute;right:16px;top:16px;background:rgba(255,255,255,.95);border-radius:10px;padding:10px 14px;font-size:13.5px;line-height:1.35;box-shadow:0 8px 24px -12px rgba(0,0,0,.4)}
+.photo-stack .tag b{display:block;font-size:15px}
+
+.strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--stone)}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.strip div{padding:26px 0}
+.strip div+div{padding-left:26px;border-left:1px solid var(--line)}
+.strip b{display:block;font-size:30px;font-weight:780;font-variation-settings:"wdth" 82;line-height:1.1}
+.strip span{font-size:14.5px;color:var(--mute)}
+
+section{padding:96px 0}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.card{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:#fff;display:flex;flex-direction:column;transition:box-shadow .25s,transform .25s}
+.card:hover{box-shadow:0 22px 44px -26px rgba(22,32,42,.4);transform:translateY(-3px)}
+.card .ph{aspect-ratio:4/3;overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.card:hover .ph img{transform:scale(1.04)}
+.card .body{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:24px;font-weight:720}
+.card p{color:var(--mute);font-size:16px;margin-top:8px}
+.card ul{list-style:none;margin:14px 0 18px;font-size:15px;color:var(--ink2)}
+.card li{padding:5px 0 5px 22px;position:relative}
+.card li::before{content:"";position:absolute;left:2px;top:13px;width:10px;height:5px;border-left:2px solid var(--tape);border-bottom:2px solid var(--tape);transform:rotate(-45deg)}
+.card a.more{margin-top:auto;font-weight:650;font-size:15.5px;color:var(--tape);text-decoration:none}
+.card a.more:hover{text-decoration:underline}
+
+.work{background:var(--stone)}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:230px;gap:14px;margin-top:40px}
+.gallery button{position:relative;border:0;padding:0;border-radius:12px;overflow:hidden;cursor:zoom-in;background:#ddd}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.gallery button:hover img{transform:scale(1.05)}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 14px 12px;text-align:left;color:#fff;font-size:14px;font-weight:600;background:linear-gradient(transparent,rgba(0,0,0,.6))}
+.g-tall{grid-row:span 2}
+.g-wide{grid-column:span 2}
+
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.rev{border:1px solid var(--line);border-radius:var(--r);padding:26px;display:flex;flex-direction:column}
+.rev .stars{font-size:17px}
+.rev blockquote{margin-top:14px;font-size:18px;line-height:1.5;flex:1}
+.rev cite{display:block;margin-top:18px;font-style:normal;font-size:14.5px;color:var(--mute)}
+.rev cite b{color:var(--ink);font-weight:650}
+.g-link{margin-top:26px;font-size:15px;color:var(--mute)}
+.g-link b{color:var(--ink)}
+
+.process{background:var(--ink);color:#fff}
+.process .lead{color:#a9b4bf}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);margin-top:46px;counter-reset:s;border-top:1px solid #2d3a47}
+.steps li{list-style:none;counter-increment:s;padding:28px 28px 0 0}
+.steps li+li{padding-left:28px;border-left:1px solid #2d3a47}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--tape);font-weight:700;margin-bottom:18px}
+.steps h3{font-size:22px;font-weight:700}
+.steps p{color:#a9b4bf;margin-top:6px;font-size:16px}
+
+.est{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;margin-top:44px;align-items:start}
+fieldset{border:0}
+fieldset+fieldset{margin-top:26px}
+legend{font-weight:650;margin-bottom:12px;font-size:15.5px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:10px 17px;font-size:15.5px;cursor:pointer;transition:border-color .2s,background .2s,color .2s}
+.opt:hover{border-color:#b9c0c6}
+.opt[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+textarea{width:100%;min-height:118px;border-radius:12px;border:1.5px solid var(--line);font:inherit;font-size:16px;padding:14px;resize:vertical}
+textarea:focus{outline:none;border-color:var(--tape)}
+.phone{position:sticky;top:96px;background:var(--stone);border:1px solid var(--line);border-radius:20px;padding:22px}
+.phone .to{font-size:13.5px;color:var(--mute);padding-bottom:12px;border-bottom:1px solid var(--line);margin-bottom:16px}
+.phone .msg{background:var(--tape);color:#fff;border-radius:18px 18px 4px 18px;padding:13px 16px;font-size:15.5px;white-space:pre-wrap;margin-left:14%}
+.phone .btn{width:100%;margin-top:18px}
+.phone small{display:block;margin-top:12px;color:var(--mute);font-size:13.5px;text-align:center}
+
+.areas{border-top:1px solid var(--line)}
+.areas .wrap{display:grid;grid-template-columns:1fr 1.4fr;gap:40px;align-items:start}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{padding:9px 16px;border-radius:999px;background:var(--stone);border:1px solid var(--line);font-size:15.5px}
+.cta{background:var(--tape);color:#fff;border-radius:22px;padding:56px;display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.cta h2{color:#fff}
+.cta p{color:#dbe6fa;margin-top:10px}
+.cta .btn-main{background:#fff;color:var(--ink)}
+.cta .btn-main:hover{background:#e9eef7}
+.cta .btn-out{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.6)}
+footer{padding:40px 0 110px;color:var(--mute);font-size:14.5px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
+footer b{color:var(--ink)}
+
+.lb{position:fixed;inset:0;z-index:60;background:rgba(10,14,18,.92);display:none;align-items:center;justify-content:center;padding:30px}
+.lb.open{display:flex}
+.lb img{max-width:min(1000px,100%);max-height:84vh;border-radius:10px}
+.lb p{position:absolute;bottom:22px;left:0;right:0;text-align:center;color:#dfe4e8;font-size:15px}
+.lb button{position:absolute;background:rgba(255,255,255,.12);border:0;color:#fff;width:48px;height:48px;border-radius:50%;cursor:pointer;font-size:22px}
+.lb .x{top:20px;right:20px}.lb .pv{left:20px;top:50%}.lb .nx{right:20px;top:50%}
+
+.fade{opacity:0;transform:translateY(16px);transition:opacity .7s,transform .7s cubic-bezier(.2,.8,.2,1)}
+.fade.in{opacity:1;transform:none}
+.callbar{display:none}
+
+@media (max-width:960px){
+  .links{display:none}
+  .hero .wrap{grid-template-columns:1fr;gap:40px}
+  .hero{padding-top:34px}
+  .strip .wrap{grid-template-columns:1fr 1fr}
+  .strip div:nth-child(3){padding-left:0;border-left:0}
+  .strip div:nth-child(n+3){border-top:1px solid var(--line)}
+  .svc,.reviews{grid-template-columns:1fr}
+  .gallery{grid-template-columns:1fr 1fr;grid-auto-rows:180px}
+  .steps{grid-template-columns:1fr}
+  .steps li,.steps li+li{padding:24px 0;border-left:0;border-bottom:1px solid #2d3a47}
+  .est,.areas .wrap{grid-template-columns:1fr}
+  .phone{position:static}
+  .cta{padding:34px 26px}
+}
+@media (max-width:640px){
+  .top .btn{display:none}
+  section{padding:72px 0}
+  .photo-stack{padding:0 0 34px 24px}
+  .photo-stack .tag{display:none}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid var(--line);backdrop-filter:blur(8px)}
+  .callbar .btn{flex:1}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.fade{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="logo" href="#"><i></i><div><b>Estrada</b><span>Painting &amp; Drywall</span></div></a>
+    <nav class="links" aria-label="Main">
+      <a href="#services">Services</a><a href="#work">Our work</a><a href="#reviews">Reviews</a><a href="#estimate">Free estimate</a>
+    </nav>
+    <a class="btn btn-main" href="tel:+17605744025"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(760) 574-4025</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div class="fade">
+      <span class="rating"><span class="stars" aria-hidden="true">★★★★★</span><span><b>4.8</b> on Google · 28 reviews</span></span>
+      <h1>Painting and drywall, <em>done right.</em></h1>
+      <p class="sub">Interior and exterior painting and drywall repair for homes and businesses across the Coachella Valley. Over 25 years in business.</p>
+      <div class="ctas">
+        <a class="btn btn-main" href="#estimate">Get a free estimate</a>
+        <a class="btn btn-out" href="tel:+17605744025">Call (760) 574-4025</a>
+      </div>
+      <p class="note">Call or text Tom directly. Estimates are always free.</p>
+    </div>
+    <div class="photo-stack fade">
+      <div class="main"><img src="img/commercial.jpg" alt="Freshly painted commercial building with palm trees in the Coachella Valley" width="796" height="796"></div>
+      <div class="inset"><img src="img/onthejob.jpg" alt="Tom patching and painting an interior wall" width="796" height="597"></div>
+      <div class="tag"><b>Homes &amp; businesses</b>Interior, exterior &amp; drywall</div>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="wrap">
+    <div><b>25+ years</b><span>in business</span></div>
+    <div><b>4.8 ★</b><span>28 Google reviews</span></div>
+    <div><b>Free</b><span>estimates</span></div>
+    <div><b>Clean</b><span>job site, every time</span></div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <h2 class="fade">What we do</h2>
+    <p class="lead fade">From one room to a full storefront, prepped properly and finished clean.</p>
+    <div class="svc">
+      <article class="card fade">
+        <div class="ph"><img src="img/interior.jpg" alt="Freshly painted white interior with new trim" loading="lazy" width="796" height="598"></div>
+        <div class="body">
+          <h3>Interior painting</h3>
+          <p>Walls, ceilings, trim and doors, with floors and furniture protected before the first coat.</p>
+          <ul><li>Bedrooms, living areas &amp; casitas</li><li>Ceilings, trim &amp; doors</li><li>Offices &amp; retail spaces</li></ul>
+          <a class="more" href="#estimate" data-job="Interior painting">Get an interior estimate</a>
+        </div>
+      </article>
+      <article class="card fade">
+        <div class="ph"><img src="img/house.jpg" alt="Desert home with a fresh exterior paint job" loading="lazy" width="796" height="598"></div>
+        <div class="body">
+          <h3>Exterior painting</h3>
+          <p>Stucco, siding, fascia and trim, prepped and painted to hold up to the desert sun.</p>
+          <ul><li>Stucco &amp; siding</li><li>Fascia, eaves &amp; trim</li><li>Storefronts &amp; commercial buildings</li></ul>
+          <a class="more" href="#estimate" data-job="Exterior painting">Get an exterior estimate</a>
+        </div>
+      </article>
+      <article class="card fade">
+        <div class="ph"><img src="img/onthejob.jpg" alt="Drywall being patched and prepped for paint" loading="lazy" width="796" height="597"></div>
+        <div class="body">
+          <h3>Drywall repair</h3>
+          <p>Holes, cracks and water damage patched and textured to match, so you can't tell where it was.</p>
+          <ul><li>Patches &amp; cracks</li><li>Texture matching</li><li>Stucco patching</li></ul>
+          <a class="more" href="#estimate" data-job="Drywall repair">Get a drywall estimate</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="work" id="work">
+  <div class="wrap">
+    <h2 class="fade">Recent work</h2>
+    <p class="lead fade">Real jobs across the valley. Tap any photo to see it bigger.</p>
+    <div class="gallery" id="gallery">
+      <button class="g-tall fade"><img src="img/boconcept.jpg" alt="" loading="lazy"><figcaption>BoConcept, Palm Desert: stucco patch &amp; paint</figcaption></button>
+      <button class="g-wide fade"><img src="img/house.jpg" alt="" loading="lazy"><figcaption>Home exterior repaint</figcaption></button>
+      <button class="fade"><img src="img/interior.jpg" alt="" loading="lazy"><figcaption>Interior walls &amp; trim</figcaption></button>
+      <button class="fade"><img src="img/wine.jpg" alt="" loading="lazy"><figcaption>Retail interior</figcaption></button>
+      <button class="g-tall fade"><img src="img/stucco.jpg" alt="" loading="lazy"><figcaption>Stucco &amp; trim</figcaption></button>
+      <button class="fade"><img src="img/commercial.jpg" alt="" loading="lazy"><figcaption>Commercial exterior</figcaption></button>
+      <button class="g-wide fade"><img src="img/siding.jpg" alt="" loading="lazy"><figcaption>Siding &amp; trim repaint</figcaption></button>
+      <button class="fade"><img src="img/onthejob.jpg" alt="" loading="lazy"><figcaption>Wall prep in progress</figcaption></button>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <h2 class="fade">What customers say</h2>
+    <div class="reviews">
+      <figure class="rev fade">
+        <span class="stars" aria-label="5 stars">★★★★★</span>
+        <blockquote>"He was on time, he protected furniture and fixtures, and when he was finished he cleaned everything up."</blockquote>
+        <cite><b>Jon F.</b> · Google review</cite>
+      </figure>
+      <figure class="rev fade">
+        <span class="stars" aria-label="5 stars">★★★★★</span>
+        <blockquote>"Thomas is reliable and really amazing in his work quality."</blockquote>
+        <cite><b>Kris K.</b> · painting &amp; drywall on a casita · Google review</cite>
+      </figure>
+      <figure class="rev fade">
+        <span class="stars" aria-label="5 stars">★★★★★</span>
+        <blockquote>"Great work, at a beyond reasonable price, quickly."</blockquote>
+        <cite><b>Paul D.</b> · Google review</cite>
+      </figure>
+    </div>
+    <p class="g-link fade"><b>4.8 out of 5</b> from 28 reviews on Google</p>
+  </div>
+</section>
+
+<section class="process">
+  <div class="wrap">
+    <h2 class="fade">How it works</h2>
+    <p class="lead fade">No runaround. You deal with Tom from the first call to the final walk-through.</p>
+    <ol class="steps">
+      <li class="fade"><h3>Call or text</h3><p>Tell Tom what needs painting or fixing. A photo helps.</p></li>
+      <li class="fade"><h3>Free estimate</h3><p>He comes out, looks at the job and gives you a clear price.</p></li>
+      <li class="fade"><h3>Job done right</h3><p>Everything covered, painted clean, and the mess leaves with him.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="estimate">
+  <div class="wrap">
+    <h2 class="fade">Get a free estimate</h2>
+    <p class="lead fade">Tap what you need and we'll write the text for you. Tom gets back to you directly.</p>
+    <div class="est">
+      <div>
+        <fieldset>
+          <legend>What do you need?</legend>
+          <div class="opts" data-group="job">
+            <button class="opt" aria-pressed="true">Interior painting</button>
+            <button class="opt" aria-pressed="false">Exterior painting</button>
+            <button class="opt" aria-pressed="false">Drywall repair</button>
+            <button class="opt" aria-pressed="false">Commercial job</button>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>How big is it?</legend>
+          <div class="opts" data-group="size">
+            <button class="opt" aria-pressed="false">One room or wall</button>
+            <button class="opt" aria-pressed="false">A few rooms</button>
+            <button class="opt" aria-pressed="false">Whole house</button>
+            <button class="opt" aria-pressed="false">Not sure</button>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Where's the job?</legend>
+          <div class="opts" data-group="city">
+            <button class="opt" aria-pressed="false">Indio</button>
+            <button class="opt" aria-pressed="false">La Quinta</button>
+            <button class="opt" aria-pressed="false">Palm Desert</button>
+            <button class="opt" aria-pressed="false">Coachella</button>
+            <button class="opt" aria-pressed="false">Rancho Mirage</button>
+            <button class="opt" aria-pressed="false">Indian Wells</button>
+            <button class="opt" aria-pressed="false">Somewhere else</button>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend><label for="notes">Anything else? (optional)</label></legend>
+          <textarea id="notes" placeholder="e.g. 3 bedrooms and a hallway, or a hole in the garage wall"></textarea>
+        </fieldset>
+      </div>
+      <div class="phone" aria-live="polite">
+        <div class="to">To: Tom · (760) 574-4025</div>
+        <div class="msg" id="msg"></div>
+        <a class="btn btn-main" id="send" href="sms:+17605744025">Send this text</a>
+        <small>Opens your phone's messages. Rather talk? <a href="tel:+17605744025">Call Tom</a></small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="areas">
+  <div class="wrap">
+    <div><h2 class="fade">Areas we serve</h2><p class="lead fade">Homes and businesses across the Coachella Valley.</p></div>
+    <div class="chips fade"><span>Indio</span><span>La Quinta</span><span>Palm Desert</span><span>Coachella</span><span>Bermuda Dunes</span><span>Indian Wells</span><span>Rancho Mirage</span><span>Cathedral City</span><span>Palm Springs</span></div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="cta fade">
+      <div><h2>Ready for fresh paint?</h2><p>Call or text Tom for a free estimate.</p></div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <a class="btn btn-main" href="tel:+17605744025">Call (760) 574-4025</a>
+        <a class="btn btn-out" href="sms:+17605744025">Send a text</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>Estrada Painting &amp; Drywall</b><br>Interior · Exterior · Drywall · Coachella Valley, CA</div>
+    <div><a href="tel:+17605744025"><b>(760) 574-4025</b></a><br>Call or text for a free estimate</div>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-main" href="tel:+17605744025">Call Tom</a>
+  <a class="btn btn-out" href="sms:+17605744025">Text Tom</a>
+</div>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <img id="lbImg" alt="">
+  <p id="lbCap"></p>
+  <button class="x" aria-label="Close">✕</button>
+  <button class="pv" aria-label="Previous photo">‹</button>
+  <button class="nx" aria-label="Next photo">›</button>
+</div>
+
+<script>
+(()=>{
+const top=document.getElementById('top');
+addEventListener('scroll',()=>top.classList.toggle('scrolled',scrollY>8),{passive:true});
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12});
+document.querySelectorAll('.fade').forEach((el,i)=>{if(el.closest('.gallery,.svc,.reviews,.steps'))el.style.transitionDelay=((i%4)*70)+'ms';io.observe(el);});
+
+const items=[...document.querySelectorAll('#gallery button')],lb=document.getElementById('lb'),li=document.getElementById('lbImg'),lc=document.getElementById('lbCap');
+let cur=0;
+function open(i){cur=(i+items.length)%items.length;const b=items[cur];li.src=b.querySelector('img').src;lc.textContent=b.querySelector('figcaption').textContent;li.alt=lc.textContent;lb.classList.add('open');lb.querySelector('.x').focus();}
+function close(){lb.classList.remove('open');items[cur].focus();}
+items.forEach((b,i)=>b.addEventListener('click',()=>open(i)));
+lb.querySelector('.x').onclick=close;
+lb.querySelector('.pv').onclick=()=>open(cur-1);
+lb.querySelector('.nx').onclick=()=>open(cur+1);
+lb.addEventListener('click',e=>{if(e.target===lb)close();});
+addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')open(cur-1);if(e.key==='ArrowRight')open(cur+1);});
+
+const state={job:'Interior painting',size:'',city:''};
+function pick(group,text){
+  document.querySelectorAll(`.opts[data-group="${group}"] .opt`).forEach(x=>x.setAttribute('aria-pressed',String(x.textContent===text)));
+  state[group]=text;build();
+}
+document.querySelectorAll('.opts').forEach(g=>g.querySelectorAll('.opt').forEach(b=>b.addEventListener('click',()=>pick(g.dataset.group,b.textContent))));
+document.querySelectorAll('[data-job]').forEach(a=>a.addEventListener('click',()=>pick('job',a.dataset.job)));
+const notes=document.getElementById('notes'),msg=document.getElementById('msg'),send=document.getElementById('send');
+notes.addEventListener('input',build);
+function build(){
+  let t=`Hi Tom, I'd like a free estimate for ${state.job==='Commercial job'?'a commercial job':state.job.toLowerCase()}`;
+  if(state.city&&state.city!=='Somewhere else')t+=` in ${state.city}`;
+  t+='.';
+  if(state.size&&state.size!=='Not sure')t+=` It's ${state.size.toLowerCase()}.`;
+  if(notes.value.trim())t+=`\n\n${notes.value.trim()}`;
+  msg.textContent=t;send.href='sms:+17605744025?&body='+encodeURIComponent(t);
+}
+build();
+})();
+</script>
+</body>
+</html>
